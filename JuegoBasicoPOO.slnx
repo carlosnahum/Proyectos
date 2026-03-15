@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="JuegoBasicoPOO/JuegoBasicoPOO.vcxproj" Id="f4a0cde1-7cde-4e6f-b45b-33ad4e94c554" />
+</Solution>
